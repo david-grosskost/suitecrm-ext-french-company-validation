@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/david-grosskost/suitecrm-ext-french-company-validation/compare/v0.1.1...v0.1.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update suitecrm-devkit to 0.39 ([#15](https://github.com/david-grosskost/suitecrm-ext-french-company-validation/issues/15)) ([8effc34](https://github.com/david-grosskost/suitecrm-ext-french-company-validation/commit/8effc341a5dac3c41d0a01648d6f8f6b7b2825c4))
+
 ## [0.1.1](https://github.com/david-grosskost/suitecrm-ext-french-company-validation/compare/v0.1.0...v0.1.1) (2026-11-13)
 
 
