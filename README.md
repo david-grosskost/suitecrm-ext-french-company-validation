@@ -5,6 +5,8 @@ chaque enregistrement (import, API, workflow) : un SIRET doit compter 14 chiffre
 de contrôle juste, un code NAF s'écrire comme `62.01Z`. La saisie est nettoyée au passage
 (espaces, points, majuscules).
 
+Nécessite french-company-fields.
+
 | Fiche | |
 |---|---|
 | Version de SuiteCRM | 8.10 (`>=8.10 <9`) |

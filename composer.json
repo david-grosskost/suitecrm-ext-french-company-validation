@@ -4,7 +4,8 @@
     "type": "suitecrm-extension",
     "license": "proprietary",
     "require": {
-        "php": ">=8.4"
+        "php": ">=8.4",
+        "david-grosskost/suitecrm-ext-french-company-fields": "^0.2"
     },
     "require-dev": {
         "david-grosskost/suitecrm-devkit": "^0.39"
@@ -20,6 +21,11 @@
         {
             "type": "vcs",
             "url": "https://github.com/david-grosskost/suitecrm-devkit",
+            "no-api": true
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/david-grosskost/suitecrm-ext-french-company-fields",
             "no-api": true
         }
     ],
