@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/david-grosskost/suitecrm-ext-french-company-validation/compare/v0.1.2...v0.1.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* require french-company-fields in composer.json ([#18](https://github.com/david-grosskost/suitecrm-ext-french-company-validation/issues/18)) ([8e30ffd](https://github.com/david-grosskost/suitecrm-ext-french-company-validation/commit/8e30ffd2a0dfc25b0b1aff956fc147eb7c6bc6ad))
+
 ## [0.1.2](https://github.com/david-grosskost/suitecrm-ext-french-company-validation/compare/v0.1.1...v0.1.2) (2026-12-16)
 
 
