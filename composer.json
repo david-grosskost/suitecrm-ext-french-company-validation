@@ -8,7 +8,7 @@
         "david-grosskost/suitecrm-ext-french-company-fields": "^0.2"
     },
     "require-dev": {
-        "david-grosskost/suitecrm-devkit": "^0.39"
+        "david-grosskost/suitecrm-devkit": "^0.44"
     },
     "autoload-dev": {
         "psr-4": {
